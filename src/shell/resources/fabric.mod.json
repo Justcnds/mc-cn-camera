@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "cncamera",
+  "version": "1.0.0",
+  "name": "CIEN Camera",
+  "description": "CIEN 相机（CIEN Camera）拟真全画幅微单摄影模组：支持光影兼容取景器、10-200mm超广角至长焦光学变焦、光圈景深虚化、慢门长曝光光轨、色彩调色预设、体素闪光灯、手持自拍杆、三脚架远程合影、SD卡、实体相册与自由拼接挂墙相框，并自动导出带EXIF画廊白边水印的高清无损PNG原图。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "license": "MIT",
+  "icon": "assets/cncamera/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cncamera.shell.CamShellMod"
+    ],
+    "client": [
+      "com.cncamera.shell.CamShellMod"
+    ],
+    "modmenu": [
+      "com.cncamera.shell.CamModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "cncamera.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}

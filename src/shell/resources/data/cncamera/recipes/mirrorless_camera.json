@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "IGI",
+    "ICI"
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "G": {"item": "minecraft:glass_pane"},
+    "C": {"item": "minecraft:copper_ingot"}
+  },
+  "result": {"item": "cncamera:mirrorless_camera", "count": 1}
+}

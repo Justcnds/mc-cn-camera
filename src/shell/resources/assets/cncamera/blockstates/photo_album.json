@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "cncamera:block/photo_album"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.cncamera.shell.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "GameRendererCameraMixin",
+    "CameraViewMixin",
+    "MouseCameraMixin",
+    "KeyboardCameraMixin",
+    "BipedCameraPoseMixin",
+    "ModelPartAlphaMixin",
+    "HeldItemCameraMixin",
+    "CameraItemRendererMixin",
+    "SelfieInputMixin",
+    "InGameHudHideMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

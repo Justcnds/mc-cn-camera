@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "RGR",
+    " I "
+  ],
+  "key": {
+    "C": {"item": "minecraft:copper_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "G": {"item": "minecraft:gold_nugget"},
+    "I": {"item": "minecraft:iron_nugget"}
+  },
+  "result": {"item": "cncamera:sd_card", "count": 1}
+}

@@ -1,0 +1,46 @@
+{
+  "shutter_click": {
+    "subtitle": "subtitles.cncamera.shutter_click",
+    "sounds": ["cncamera:shutter_click"]
+  },
+  "focus_beep": {
+    "subtitle": "subtitles.cncamera.focus_beep",
+    "sounds": ["cncamera:focus_beep"]
+  },
+  "timer_tick": {
+    "subtitle": "subtitles.cncamera.timer_tick",
+    "sounds": ["cncamera:timer_tick"]
+  },
+  "flash_pop": {
+    "subtitle": "subtitles.cncamera.flash_pop",
+    "sounds": ["cncamera:flash_pop"]
+  },
+  "zoom_motor": {
+    "subtitle": "subtitles.cncamera.zoom_motor",
+    "sounds": [
+      "cncamera:zoom_motor",
+      "cncamera:zoom_motor_2",
+      "cncamera:zoom_motor_3"
+    ]
+  },
+  "dial_tick": {
+    "subtitle": "subtitles.cncamera.dial_tick",
+    "sounds": ["cncamera:dial_tick"]
+  },
+  "camera_power": {
+    "subtitle": "subtitles.cncamera.camera_power",
+    "sounds": ["cncamera:camera_power"]
+  },
+  "selfie_swivel": {
+    "subtitle": "subtitles.cncamera.selfie_swivel",
+    "sounds": ["cncamera:selfie_swivel"]
+  },
+  "aperture_click": {
+    "subtitle": "subtitles.cncamera.aperture_click",
+    "sounds": ["cncamera:aperture_click"]
+  },
+  "photo_print": {
+    "subtitle": "subtitles.cncamera.photo_print",
+    "sounds": ["cncamera:photo_print"]
+  }
+}
