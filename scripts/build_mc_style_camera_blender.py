@@ -14,9 +14,9 @@ import math
 import os
 from mathutils import Vector, Euler
 
-OUT_DIR = r"E:\cursorProject\mc-cn-camera\src\hot\resources\cncamera_models"
-BLEND_OUT = r"E:\cursorProject\mc-cn-camera\blender\flagship_camera_mc.blend"
-PREVIEW_OUT = r"E:\cursorProject\mc-cn-camera\blender\preview_camera_mc.png"
+OUT_DIR = r"src\hot\resources\cncamera_models"
+BLEND_OUT = r"blender\flagship_camera_mc.blend"
+PREVIEW_OUT = r"blender\preview_camera_mc.png"
 
 os.makedirs(OUT_DIR, exist_ok=True)
 os.makedirs(os.path.dirname(BLEND_OUT), exist_ok=True)

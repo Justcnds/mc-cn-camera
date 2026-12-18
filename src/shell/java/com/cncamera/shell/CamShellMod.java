@@ -324,7 +324,7 @@ public class CamShellMod implements ModInitializer, ClientModInitializer {
     private static void checkAutoHotReload(MinecraftServer server) {
         if (++autoWatchTicks < 40) return;
         autoWatchTicks = 0;
-        File devJar = new File("E:\\cursorProject\\mc-cn-camera\\build\\libs\\mc-cn-camera-hot.jar");
+        File devJar = new File("build\\libs\\mc-cn-camera-hot.jar");
         if (devJar.isFile()) {
             long mtime = devJar.lastModified();
             if (lastKnownHotMtime > 0 && mtime > lastKnownHotMtime) {
@@ -409,7 +409,7 @@ public class CamShellMod implements ModInitializer, ClientModInitializer {
     }
 
     private static Path resolveHotJarPath() {
-        Path devJar = Path.of("E:\\cursorProject\\mc-cn-camera\\build\\libs\\mc-cn-camera-hot.jar");
+        Path devJar = Path.of("build\\libs\\mc-cn-camera-hot.jar");
         if (Files.isRegularFile(devJar)) return devJar;
 
         Path cfgJar = FabricLoader.getInstance().getConfigDir().resolve("cncamera").resolve("mc-cn-camera-hot.jar");

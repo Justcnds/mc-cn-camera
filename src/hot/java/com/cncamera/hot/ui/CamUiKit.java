@@ -52,7 +52,7 @@ public final class CamUiKit {
         } catch (Throwable ignored) {
             return;
         }
-        File resBase = new File("E:\\cursorProject\\mc-cn-camera\\src\\shell\\resources\\assets\\cncamera");
+        File resBase = new File("src\\shell\\resources\\assets\\cncamera");
         if (!resBase.isDirectory()) return;
         loadDiskPng(mc, new File(resBase, "textures/gui/ui_atlas.png"), UI_ATLAS);
         loadDiskPng(mc, new File(resBase, "icon.png"), MOD_ICON);

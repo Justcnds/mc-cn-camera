@@ -13,7 +13,7 @@ TEX_GUI = RES / "textures" / "gui"
 TEX_ITEM = RES / "textures" / "item"
 TEX_ENTITY = RES / "textures" / "entity"
 SOUNDS = RES / "sounds"
-CN_HUB_ICONS = Path(r"E:\cursorProject\mc-cn-hub\src\shell\resources\assets\cnhub\textures\gui\icons")
+CN_HUB_ICONS = Path(r"..\\mc-cn-hub\\src\shell\resources\assets\cnhub\textures\gui\icons")
 
 for d in (TEX_GUI, TEX_ITEM, TEX_ENTITY, SOUNDS):
     d.mkdir(parents=True, exist_ok=True)

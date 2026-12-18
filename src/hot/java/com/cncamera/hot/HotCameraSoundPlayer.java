@@ -31,7 +31,7 @@ import java.util.concurrent.ThreadLocalRandom;
 public final class HotCameraSoundPlayer {
     private static final Logger LOGGER = LoggerFactory.getLogger("mc-cn-camera");
     private static final Path WORKSPACE_SOUNDS_DIR =
-            Paths.get("E:\\cursorProject\\mc-cn-camera\\src\\shell\\resources\\assets\\cncamera\\sounds");
+            Paths.get("src\\shell\\resources\\assets\\cncamera\\sounds");
     private static final int SOURCE_POOL_SIZE = 12;
 
     private static final class PcmClip {

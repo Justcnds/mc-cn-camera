@@ -3,7 +3,7 @@ import math
 from pathlib import Path
 from PIL import Image, ImageDraw
 
-ROOT = Path(r"E:\cursorProject\mc-cn-camera\src\shell\resources\assets\cncamera")
+ROOT = Path(r"src\shell\resources\assets\cncamera")
 TEX_DIR = ROOT / "textures" / "item"
 MOD_DIR = ROOT / "models" / "item"
 
